@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- TODO before going live: put the shop name and city in the title and description -->
+  <title>Corporate Gifting &amp; Bulk Pigeon Kitchenware</title>
+  <meta name="description"
+    content="Pigeon kitchenware in bulk for corporate gifts, Diwali, weddings and dealer rewards. Choose products, set quantities and get a quotation on WhatsApp.">
+  <meta name="theme-color" content="#F5A81C">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Corporate Gifting &amp; Bulk Pigeon Kitchenware">
+  <meta property="og:description" content="Choose products, set quantities and get a quotation on WhatsApp.">
+  <!-- TODO before going live: use the full web address, e.g. https://example.com/images/og-image.png -->
+  <meta property="og:image" content="images/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a class="skip" href="#products">Skip to products</a>
+  <div id="setup" class="setup" hidden></div>
+
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="#home"><img src="images/favicon.svg" alt="" width="36" height="36"><span
+          data-shop="name">Corporate Gifting</span></a>
+      <nav aria-label="Main">
+        <a href="#products">Products</a>
+        <a href="#occasions">Occasions</a>
+        <a href="#how">How it works</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="btn btn-dark" type="button" data-open-quote>Quote list <span class="count"
+          data-count>0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-in">
+        <div>
+          <h1>Gifts that get used every day.</h1>
+          <p class="lead">Pigeon kitchenware in bulk, for your team, your clients and your celebrations. Pick the
+            products, set the quantities, and get one quotation on WhatsApp.</p>
+          <div class="row">
+            <a class="btn btn-dark btn-lg" href="#products">Browse products</a>
+            <a class="btn btn-white btn-lg" data-wa href="#contact"><svg class="wa" aria-hidden="true">
+                <use href="#i-wa" />
+              </svg>Chat with Us</a>
+          </div>
+          <p class="badge" data-dealer hidden>Authorised Pigeon dealer</p>
+        </div>
+        <img class="hero-art" src="images/hero.svg" width="700" height="310"
+          alt="Illustration of a kettle, a gift-wrapped pressure cooker and a steel bottle on a shelf">
+      </div>
+    </section>
+
+    <section class="wrap sec" id="products">
+      <div class="sec-head">
+        <h2>Choose your products</h2>
+        <p>Tap a product to see its features. Add as many as you like to your quote list. Prices depend on quantity, so
+          you get them in your quotation.</p>
+      </div>
+      <div class="filters">
+        <div class="field">
+          <label for="q">Search</label>
+          <input id="q" type="search" placeholder="Try “kettle” or “set”" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="occ">Occasion</label>
+          <select id="occ">
+            <option value="">Any occasion</option>
+          </select>
+        </div>
+      </div>
+      <div class="chips" id="cats" role="group" aria-label="Filter by category"></div>
+      <p class="result" id="result" role="status"></p>
+      <ul class="grid" id="grid"></ul>
+      <div class="none" id="none" hidden>
+        <p>No products match. Clear the filters, or describe what you need and we will check for you.</p>
+        <div class="row"><button class="btn btn-dark" type="button" id="clear">Clear filters</button><button
+            class="btn btn-line" type="button" data-open-quote>Describe what you need</button></div>
+      </div>
+      <p class="small">The final model, colour and packing are confirmed in your quotation.</p>
+      <noscript>
+        <p>Please turn on JavaScript to see the product list, or contact the shop directly.</p>
+      </noscript>
+    </section>
+
+    <section class="band" id="occasions">
+      <div class="wrap sec">
+        <div class="sec-head">
+          <h2>Start with the occasion</h2>
+          <p>See the products that suit it.</p>
+        </div>
+        <div class="occ" id="occGrid"></div>
+      </div>
+    </section>
+
+    <section class="wrap sec" id="how">
+      <div class="sec-head">
+        <h2>From list to delivery</h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Make your list</h3>
+          <p>Add one product or many, with a quantity for each.</p>
+        </li>
+        <li>
+          <h3>Send it on WhatsApp</h3>
+          <p>Your list becomes a ready-written message. You only press Send.</p>
+        </li>
+        <li>
+          <h3>Get your quotation</h3>
+          <p>The shop replies with prices and answers your questions in the same chat.</p>
+        </li>
+        <li>
+          <h3>Confirm the order</h3>
+          <p>Agree on packing, payment and delivery date before anything is booked.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="wrap sec split">
+      <div>
+        <h2>Why kitchenware works as a gift</h2>
+        <ul class="why">
+          <li><strong>It stays in use.</strong> A cooker or bottle is picked up daily, long after sweets are finished.
+          </li>
+          <li><strong>It suits everyone.</strong> Every home has a kitchen, so one choice works for a whole team.</li>
+          <li><strong>It fits different budgets.</strong> Mix bottles for the team with cookware sets for key clients in
+            one quote.</li>
+          <li><strong>You deal with the shop.</strong> Your message goes straight to its WhatsApp, not to a call centre.
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Why are there no prices on the website?</summary>
+            <p>Bulk prices change with quantity, model and delivery place. Send your list and you will get a price for
+              exactly what you need.</p>
+          </details>
+          <details>
+            <summary>Can I order less than the minimum quantity?</summary>
+            <p>You can still send the request. We will confirm with you if we can supply a smaller quantities.</p>
+          </details>
+          <details>
+            <summary>Can our company logo be added?</summary>
+            <p>Tick the logo option in the quote form. Whether it is possible depends on the product and quantity, and
+              we will confirm it in the quotation.</p>
+          </details>
+          <details>
+            <summary>Do you deliver to our city?</summary>
+            <p><span data-shop="deliveryArea"></span> Mention your city in the quote form and we will confirm delivery
+              time ASAP.</p>
+          </details>
+          <details>
+            <summary>Does sending a request confirm my order?</summary>
+            <p>No. It only asks for a quotation. Nothing is ordered until you agree with us.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap sec contact-in">
+        <div>
+          <h2>Talk to Us</h2>
+          <p class="lead">Not sure what to choose? Share your budget and how many people you are gifting.</p>
+          <div class="row">
+            <a class="btn btn-wa btn-lg" data-wa href="#contact"><svg class="wa" aria-hidden="true">
+                <use href="#i-wa" />
+              </svg>Chat with Us</a>
+            <button class="btn btn-ghost btn-lg" type="button" data-open-quote>Request a quotation</button>
+          </div>
+        </div>
+        <dl id="details"></dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>© <span id="year"></span> <span data-shop="name"></span></p>
+      <p>Pigeon is a trademark of its respective owner.</p>
+    </div>
+  </footer>
+
+  <a class="float" data-wa href="#contact" aria-label="Chat on WhatsApp"><svg class="wa" aria-hidden="true">
+      <use href="#i-wa" />
+    </svg></a>
+
+  <dialog id="quote" aria-labelledby="quoteTitle">
+    <div class="panel">
+      <div class="panel-head">
+        <h2 id="quoteTitle" tabindex="-1">Your quote list</h2>
+        <button class="x" type="button" data-close aria-label="Close">×</button>
+      </div>
+
+      <div id="stepForm">
+        <div id="empty" class="empty">
+          <p>Know the exact products? Add them to your list. If not, just tell us the type and quantity below.</p>
+          <button class="btn btn-line" type="button" data-close data-browse>Browse products</button>
+        </div>
+        <ul id="items" class="items"></ul>
+        <button id="more" class="link" type="button" data-close data-browse>Add more products</button>
+
+        <form id="form" novalidate>
+          <div id="quick" class="quick">
+            <h3>What do you need?</h3>
+            <div class="two">
+              <div class="field"><label for="fCat">Category</label><select id="fCat" aria-describedby="eCat">
+                  <option value="">Choose one</option>
+                </select>
+                <p class="err" id="eCat"></p>
+              </div>
+              <div class="field"><label for="fQty">Approximate quantity</label><select id="fQty"
+                  aria-describedby="eQty">
+                  <option value="">Choose one</option>
+                  <option>Up to 25 pieces</option>
+                  <option>26 to 50 pieces</option>
+                  <option>51 to 100 pieces</option>
+                  <option>101 to 250 pieces</option>
+                  <option>More than 250 pieces</option>
+                  <option>Not decided yet</option>
+                </select>
+                <p class="err" id="eQty"></p>
+              </div>
+            </div>
+          </div>
+          <h3>Your details</h3>
+          <div class="field"><label for="fName">Name</label><input id="fName" autocomplete="name" maxlength="80"
+              aria-describedby="eName">
+            <p class="err" id="eName"></p>
+          </div>
+          <div class="field"><label for="fPhone">Mobile number</label><input id="fPhone" type="tel" autocomplete="tel"
+              maxlength="20" aria-describedby="ePhone">
+            <p class="err" id="ePhone"></p>
+          </div>
+          <div class="two">
+            <div class="field"><label for="fCompany">Company <i>optional</i></label><input id="fCompany"
+                autocomplete="organization" maxlength="100"></div>
+            <div class="field"><label for="fCity">Delivery city <i>optional</i></label><input id="fCity"
+                autocomplete="address-level2" maxlength="60"></div>
+          </div>
+          <div class="field"><label for="fDate">Needed by <i>optional</i></label><input id="fDate" type="date"
+              aria-describedby="eDate">
+            <p class="err" id="eDate"></p>
+          </div>
+          <label class="check"><input id="fLogo" type="checkbox"> We would like our logo on the products</label>
+          <div class="field"><label for="fNote">Note <i>optional</i></label><textarea id="fNote" rows="3"
+              maxlength="500" placeholder="Budget per gift, sizes, packing…"></textarea></div>
+          <button class="btn btn-wa btn-lg wide" type="submit"><svg class="wa" aria-hidden="true">
+              <use href="#i-wa" />
+            </svg>Request quote on WhatsApp</button>
+          <p class="small">WhatsApp opens with your request written out. Nothing is sent until you press Send there.</p>
+        </form>
+      </div>
+
+      <div id="stepSent" hidden>
+        <p class="lead">WhatsApp should now be open with your request. <strong>Press Send there</strong> to reach the
+          shop.</p>
+        <pre id="preview" tabindex="0" aria-label="Your message"></pre>
+        <div class="stack">
+          <a class="btn btn-wa btn-lg wide" id="again" target="_blank" rel="noopener">Open WhatsApp again</a>
+          <button class="btn btn-line wide" type="button" id="copy">Copy message</button>
+          <button class="btn btn-line wide" type="button" id="edit">Change my request</button>
+          <button class="link" type="button" id="done">I have sent it, clear my list</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="product" aria-labelledby="pName">
+    <button class="x" type="button" data-close aria-label="Close">×</button>
+    <div class="p-scroll" id="pScroll">
+      <div class="p-pic"><img id="pImg" alt="">
+        <p id="pOther" hidden>Photo shows another colour.</p>
+      </div>
+      <div class="p-info">
+        <h2 id="pName" tabindex="-1"></h2>
+        <p class="p-about" id="pAbout"></p>
+        <div id="pChoices"></div>
+        <p class="err" id="pErr" role="alert"></p>
+        <dl id="pSpecs"></dl>
+        <div id="pFeatWrap">
+          <h3>Features</h3>
+          <ul id="pFeatures"></ul>
+        </div>
+      </div>
+    </div>
+    <div class="p-act">
+      <button class="btn btn-line" type="button" id="pToggle"></button>
+      <button class="btn btn-dark" type="button" id="pQuote">Get quote</button>
+    </div>
+  </dialog>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5.100-1.300A10 10 0 1 0 12 2Zm0 1.900a8.100 8.100 0 1 1-4.300 15l-.3-.2-2.900.8.800-2.800-.2-.3A8.100 8.100 0 0 1 12 3.900ZM8.300 7.300c-.2 0-.5.1-.8.4-.3.300-1 1-1 2.400s1 2.800 1.200 3c.1.200 2 3.100 4.900 4.300 2.400.9 2.900.8 3.400.7.500 0 1.700-.7 1.900-1.300.2-.7.2-1.300.2-1.400-.1-.1-.3-.2-.5-.3l-1.800-.9c-.3-.1-.5-.1-.7.200l-.7 1c-.2.200-.3.200-.6.1-.3-.2-1.200-.5-2.300-1.400-.8-.8-1.400-1.700-1.600-2-.1-.3 0-.4.200-.6l.4-.5.3-.5v-.5l-.9-2c-.2-.5-.4-.6-.6-.6l-1-.1Z" />
+    </symbol>
+  </svg>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
